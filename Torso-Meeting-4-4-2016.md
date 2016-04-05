@@ -12,3 +12,7 @@ We decided that it should maintain its current behavior of staying consistent (f
 ## Release-it
 
 Let's make a standard and easy way to release. We're choosing release-it (https://github.com/webpro/release-it) that deploys to npm and to github for you.
+
+## Child Views
+
+We had a discussion about #238 and what it would mean to simplify the attachTrackedViews logic. End result, we'd like to see a small demo/conversion comparison to understand what we be improving/saving.
