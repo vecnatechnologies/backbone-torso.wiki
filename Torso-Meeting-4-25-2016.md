@@ -6,7 +6,9 @@
 * Data Utils
 
 jQuery alternatives - Zepto, just browser document api.
+
 Child View - waiting on Ben
+
 Data Utils - meeting scheduled for Thursday.
 
 
